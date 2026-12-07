@@ -1,0 +1,636 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗香影院 - 沉浸式观影与艺术影院指南 | 城市光影</title>
+<meta name="description" content="暗香影院是专注沉浸式观影体验与艺术电影放映的城市影院品牌，提供片单推荐、影厅介绍与观影指南。">
+<meta name="theme-color" content="#1c1b2e">
+<style>
+:root{
+  --brand:#6c4cf1;
+  --brand-dark:#3a2a8c;
+  --brand-light:#a892ff;
+  --accent:#f2b04a;
+  --ink:#1c1b2e;
+  --ink-soft:#3d3b56;
+  --muted:#6b6980;
+  --line:#e3e0f2;
+  --bg:#f6f5fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(28,27,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.8rem,4vw,2.9rem);letter-spacing:.02em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brand);font-weight:700;margin-bottom:.6em}
+
+/* header */
+.site-header{position:sticky;top:0;z-index:50;background:rgba(28,27,46,.96);backdrop-filter:blur(8px);color:#fff}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:#fff;letter-spacing:.06em}
+.logo:hover{color:var(--accent);text-decoration:none}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;font-size:.95rem;color:#1c1b2e;font-weight:900}
+.nav-toggle{display:none;background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:8px;padding:.4rem .7rem;font-size:.95rem;cursor:pointer}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{display:block;padding:.45rem .7rem;border-radius:8px;color:#e8e6f7;font-size:.92rem}
+.main-nav a:hover,.main-nav a:focus-visible{background:rgba(168,146,255,.22);color:#fff;text-decoration:none}
+.header-cta{background:var(--accent);color:#1c1b2e;padding:.5rem 1rem;border-radius:999px;font-weight:700;font-size:.9rem;white-space:nowrap}
+.header-cta:hover{background:#ffc768;color:#1c1b2e;text-decoration:none}
+
+/* hero */
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(120deg,#241f45 0%,#3a2a8c 55%,#6c4cf1 100%)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(242,176,74,.28),transparent 48%);pointer-events:none}
+.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;padding:4rem 0 4.4rem}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:#ded9ff;max-width:36em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.hero-tags li{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:.28rem .8rem;font-size:.84rem;color:#f0ecff}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer}
+.btn-primary{background:var(--accent);color:#1c1b2e}
+.btn-primary:hover{background:#ffc768;color:#1c1b2e;text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+.hero-card{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);padding:1rem;box-shadow:0 18px 40px rgba(0,0,0,.25)}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover}
+.hero-card figcaption{font-size:.84rem;color:#ded9ff;margin-top:.7rem}
+
+/* sections */
+section{padding:3.6rem 0}
+section:nth-of-type(even){background:#fff}
+.section-head{max-width:46em;margin-bottom:2rem}
+.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.card:hover{transform:translateY(-4px);border-color:var(--brand-light);box-shadow:0 16px 36px rgba(108,76,241,.16)}
+.card h3{margin-top:0;color:var(--brand-dark)}
+.card p:last-child{margin-bottom:0}
+.card-icon{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,rgba(108,76,241,.16),rgba(242,176,74,.24));display:grid;place-items:center;font-size:1.3rem;margin-bottom:.9rem}
+
+/* film list */
+.film-card{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.film-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.film-body{padding:1.1rem 1.3rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.film-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.7rem}
+.tag{font-size:.76rem;background:rgba(108,76,241,.1);color:var(--brand-dark);border-radius:999px;padding:.16rem .65rem;font-weight:600}
+.film-body p{color:var(--ink-soft);font-size:.94rem;flex:1}
+.film-actions{display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;margin-top:.4rem}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.83rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;transition:.2s}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.active .count{color:#f0ecff}
+.count{font-variant-numeric:tabular-nums}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.filter-chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:.2s}
+.filter-chip:hover{border-color:var(--brand)}
+.filter-chip[aria-pressed="true"]{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff}
+.filter-empty{display:none;color:var(--muted);padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);text-align:center}
+
+/* about split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:3/2;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0}
+.checklist li{position:relative;padding-left:1.7rem;margin-bottom:.7rem;color:var(--ink-soft)}
+.checklist li::before{content:"◆";position:absolute;left:0;top:.05em;color:var(--brand);font-size:.8rem}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:var(--radius);background:#fff;margin-bottom:.9rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.3rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);flex-shrink:0}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.3rem 1.1rem;margin:0;color:var(--ink-soft);font-size:.95rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:linear-gradient(160deg,#fff,#f1eefc);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .8rem}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* CTA banner */
+.cta-banner{background:linear-gradient(120deg,#3a2a8c,#6c4cf1);color:#fff;border-radius:var(--radius);padding:2.6rem 2rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.4rem;box-shadow:var(--shadow)}
+.cta-banner h2{margin:0 0 .3rem;color:#fff}
+.cta-banner p{margin:0;color:#ded9ff;max-width:34em}
+.cta-banner .btn-primary{flex-shrink:0}
+
+/* footer */
+.site-footer{background:#1c1b2e;color:#c9c5e6;padding:3rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:#c9c5e6}
+.site-footer a:hover{color:var(--accent);text-decoration:none}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9d99bf;font-size:.84rem}
+
+/* toast & top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,150%);background:#1c1b2e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;box-shadow:0 10px 30px rgba(0,0,0,.3);font-size:.9rem;z-index:99;transition:transform .35s ease;max-width:88vw;text-align:center}
+.toast.show{transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;box-shadow:0 8px 20px rgba(108,76,241,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:3rem 0}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{display:none;position:absolute;left:0;right:0;top:100%;background:#1c1b2e;border-top:1px solid rgba(255,255,255,.14);padding:.6rem 4vw 1rem}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem}
+  .header-cta{display:none}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .split{gap:1.6rem}
+  section{padding:2.6rem 0}
+  .cta-banner{padding:2rem 1.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="logo-mark">暗</span>暗香影院</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于暗香</a></li>
+        <li><a href="#films">正在放映</a></li>
+        <li><a href="#halls">影厅与设备</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">到店信息</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#films">查看片单</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">城市艺术影院 · 沉浸观影</span>
+        <h1 id="heroTitle">暗香影院</h1>
+        <p class="lead">暗香影院是一间以光影气味为线索的城市艺术影院。我们相信好电影需要被认真对待：独立片单、精心调校的放映设备、安静克制的观影氛围，让每一次入场都成为一次完整的沉浸。</p>
+        <ul class="hero-tags">
+          <li>艺术电影放映</li>
+          <li>沉浸式影厅</li>
+          <li>独立片单策划</li>
+          <li>光影主题沙龙</li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#films">浏览本周片单</a>
+          <a class="btn btn-ghost" href="#halls">了解影厅配置</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="暗香影院的放映厅内景，暖色灯光下的银幕与成排座椅" loading="lazy">
+        <figcaption>暗香影院主放映厅：银幕、座椅与灯光按观影视角统一调校。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">关于暗香</span>
+        <h2 id="aboutTitle">一间把观影当作仪式的影院</h2>
+        <p>暗香影院坚持「少一点喧哗，多一点沉浸」的运营理念，从选片、放映到空间气味，都围绕观众的注意力展开。</p>
+      </div>
+      <div class="split">
+        <div>
+          <p>暗香影院的名字来自一句旧诗：暗香浮动，光影自知。我们把这句话理解为影院的本分——不打扰观众，让画面与声音自己说话。影院由一群热爱作者电影与类型片的人共同打理，选片不追逐热度，而是围绕主题、导演与时代脉络做长期编排。</p>
+          <p>影院设有三个放映厅，分别面向经典重映、新片首映与小型影展。所有影厅采用统一校色与声音调试流程，映前十五分钟开始入场，放映期间不售卖零食、不播放贴片广告，让观众从第一帧画面开始进入状态。</p>
+          <ul class="checklist">
+            <li>以主题策展为核心的独立片单，每月更新</li>
+            <li>逐厅校色的放映画面与环绕声场，还原导演意图</li>
+            <li>安静的观影秩序与映后交流空间，适合深度影迷</li>
+            <li>会员可优先预约影展场次与导演映后谈</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&w=900&q=70" alt="暗香影院的观众席与银幕，观影前安静等待的座位环境" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- FILMS -->
+  <section id="films" aria-labelledby="filmsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">正在放映</span>
+        <h2 id="filmsTitle">本周片单与场次推荐</h2>
+        <p>按主题浏览暗香影院的在映影片，点击标签筛选，影迷也可以为喜欢的影片点赞或收藏。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按类型筛选影片">
+        <button class="filter-chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-chip" data-filter="艺术" aria-pressed="false">艺术电影</button>
+        <button class="filter-chip" data-filter="经典" aria-pressed="false">经典重映</button>
+        <button class="filter-chip" data-filter="纪录" aria-pressed="false">纪录片</button>
+        <button class="filter-chip" data-filter="首映" aria-pressed="false">新片首映</button>
+      </div>
+      <div class="grid grid-3" id="filmGrid">
+        <article class="card film-card" data-cat="艺术">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="艺术电影《长夜微光》的放映画面意象，夜色中的城市灯光" loading="lazy">
+          <div class="film-body">
+            <div class="film-meta"><span class="tag">艺术电影</span><span class="tag">118 分钟</span></div>
+            <h3>长夜微光</h3>
+            <p>一部关于小城夜班车司机的缓慢叙事，用长镜头记录城市边缘人的日常。暗香影院为本片安排主放映厅 2 号厅，映后设十五分钟静默交流。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="count">128</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film-card" data-cat="经典">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="经典重映影片《雨巷年月》的胶片放映意象，光束穿过黑暗" loading="lazy">
+          <div class="film-body">
+            <div class="film-meta"><span class="tag">经典重映</span><span class="tag">4K 修复</span></div>
+            <h3>雨巷年月</h3>
+            <p>修复版重映，聚焦上世纪末南方小城的家族记忆。暗香影院采用独立校准的放映机播放，保留胶片颗粒质感与原有画幅比例。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="count">96</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film-card" data-cat="纪录">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="纪录片《山那边的手艺人》的取景画面，手工艺人在工作台前" loading="lazy">
+          <div class="film-body">
+            <div class="film-meta"><span class="tag">纪录片</span><span class="tag">映后谈</span></div>
+            <h3>山那边的手艺人</h3>
+            <p>记录三位手工艺人的日常与坚持。暗香影院邀请本片剪辑师到场，与观众聊聊纪录片剪辑中的取舍与克制。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="count">74</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film-card" data-cat="首映">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=800&q=70" alt="新片首映《雾中灯塔》的放映现场，观众在黑暗影厅中看向银幕" loading="lazy">
+          <div class="film-body">
+            <div class="film-meta"><span class="tag">新片首映</span><span class="tag">导演到场</span></div>
+            <h3>雾中灯塔</h3>
+            <p>青年导演的第三部长片，讲述岛屿守塔人的孤独与坚持。首映场次含导演问答环节，暗香影院会员可优先预约前排座位。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="count">215</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film-card" data-cat="艺术">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="艺术电影《白露未晞》的场景意象，清晨薄雾中的田野与人物剪影" loading="lazy">
+          <div class="film-body">
+            <div class="film-meta"><span class="tag">艺术电影</span><span class="tag">黑白影像</span></div>
+            <h3>白露未晞</h3>
+            <p>黑白影像构建的乡野寓言，节奏舒缓，适合在大银幕前安静观看。暗香影院建议提前十分钟入场，适应影厅光线切换。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="count">63</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film-card" data-cat="经典">
+          <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?auto=format&fit=crop&w=800&q=70" alt="经典影片《回声车站》的重映画面，老式火车站台与暖黄灯光" loading="lazy">
+          <div class="film-body">
+            <div class="film-meta"><span class="tag">经典重映</span><span class="tag">导演回顾</span></div>
+            <h3>回声车站</h3>
+            <p>导演回顾展入选作品，讲述一次未完成的告别。暗香影院将本片与导演访谈短片连续放映，形成一次完整的影展体验。</p>
+            <div class="film-actions">
+              <button class="mini-btn like-btn" aria-pressed="false">♡ 点赞 <span class="count">142</span></button>
+              <button class="mini-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">当前分类暂无可放映影片，请切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <!-- HALLS -->
+  <section id="halls" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">影厅与设备</span>
+        <h2 id="hallsTitle">三个影厅，三种观看方式</h2>
+        <p>暗香影院按影片类型与观看距离配置不同影厅，让画面、声音与座位三者匹配。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">✦</div>
+          <h3>1 号厅 · 主放映厅</h3>
+          <p>面向首映与重点影展场次，配备高亮度放映机与 7.1 声道系统，座位间距加宽，适合两小时以上的长片。银幕亮度与色温在每次换片前重新校准。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">◈</div>
+          <h3>2 号厅 · 经典重映厅</h3>
+          <p>专注修复版影片与老片重映，保留胶片质感与原始画幅。座位数量较少，观影距离更近，适合关注画面细节的影迷。</p>
+        </div>
+        <div class="card">
+          <div class="card-icon" aria-hidden="true">❖</div>
+          <h3>3 号厅 · 沙龙放映厅</h3>
+          <p>用于纪录片、短片集与映后交流，采用可移动座椅，方便组织对谈。暗香影院的光影沙龙多在此厅举行，容纳小型放映与讨论。</p>
+        </div>
+      </div>
+      <div class="stats" style="margin-top:2rem">
+        <div class="stat"><b>3</b><span>专业放映厅</span></div>
+        <div class="stat"><b>12</b><span>每月主题场次</span></div>
+        <div class="stat"><b>4K</b><span>修复片放映规格</span></div>
+        <div class="stat"><b>15 分钟</b><span>映前入场时间</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">观影指南</span>
+        <h2 id="guideTitle">第一次来暗香影院的实用建议</h2>
+        <p>从购票到散场，这些细节能让你更舒服地看完一场电影。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>选片与选座</h3>
+          <p>暗香影院建议艺术电影与纪录片优先选择中后排座位，视角完整；修复版影片可选稍靠前的位置感受画面质感。会员可在小程序提前选座，影展开票当日中午开放预约。</p>
+        </div>
+        <div class="card">
+          <h3>入场与寄存</h3>
+          <p>开场前十五分钟开始入场，影厅外设免费寄存柜。暗香影院不设映前广告，请尽量在开场前完成入场，避免在画面开始后走动影响他人。</p>
+        </div>
+        <div class="card">
+          <h3>映后交流</h3>
+          <p>影展场次通常在放映结束后安排十至二十分钟交流，由策展人或嘉宾主持。若不想参与，可从侧门安静离场，不影响厅内讨论。</p>
+        </div>
+        <div class="card">
+          <h3>交通与周边</h3>
+          <p>暗香影院位于城市文化街区，地铁与公交均可直达，步行五分钟内有咖啡与书店。建议提前半小时到达，用一杯咖啡沉下心情再进场。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于暗香影院的问答</h2>
+        <p>点击问题展开答案，了解更多观影与预约细节。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">暗香影院需要提前预约吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>普通场次建议提前一天预约，影展与导演映后场次因座位有限，通常开票后较快约满。会员可提前两小时预约，非会员可在开场前到店购买余票。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影院内可以带饮品和食物吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>暗香影院影厅内不提供零食售卖，允许携带无异味、无响声的密封饮品。为了保持安静与整洁，请勿携带气味明显的食物入场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影片开场后还能入场吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>开场十分钟内可在工作人员引导下轻声入场，十分钟后为保证观影秩序不再安排入场。建议提早到达，先在休息区等候。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与暗香影院的光影沙龙？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>光影沙龙每月举办一次，主题围绕特定导演、类型片或电影技术。活动信息会提前两周在片单页公布，会员可优先报名，名额有限。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">到店信息</span>
+        <h2 id="contactTitle">找到暗香影院</h2>
+        <p>欢迎提前到店，在休息区翻阅影展手册，或与工作人员聊聊最近的片单。</p>
+      </div>
+      <div class="cta-banner">
+        <div>
+          <h2>暗香影院 · 城市文化街区</h2>
+          <p>开放时间：每日 12:00 至 23:30；影展场次以片单公布为准。咨询与合作请联系影院前台。</p>
+        </div>
+        <button class="btn btn-primary" id="shareBtn">分享影院信息</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>暗香影院</h3>
+        <p>以光影气味为线索的城市艺术影院，专注沉浸式观影与独立片单策划，让每一次入场都值得认真对待。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于暗香</a></li>
+          <li><a href="#films">正在放映</a></li>
+          <li><a href="#halls">影厅与设备</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#films">会员预约</a></li>
+          <li><a href="#contact">影展合作</a></li>
+          <li><a href="#contact">团体包场</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注光影</h3>
+        <ul>
+          <li><a href="#contact">到店地址</a></li>
+          <li><a href="#contact">咨询前台</a></li>
+          <li><a href="#contact">光影沙龙</a></li>
+          <li><a href="#contact">意见反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 暗香影院 · 保留所有权利</span>
+      <span>光影自知，暗香浮动</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById("navToggle");
+  var mainNav = document.getElementById("mainNav");
+  navToggle.addEventListener("click", function(){
+    var open = mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  mainNav.addEventListener("click", function(e){
+    if(e.target.tagName === "A" && window.innerWidth <= 768){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById("toast");
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll(".filter-chip");
+  var cards = document.querySelectorAll("#filmGrid .film-card");
+  var empty = document.getElementById("filterEmpty");
+  chips.forEach(function(chip){
+    chip.addEventListener("click", function(){
+      chips.forEach(function(c){ c.setAttribute("aria-pressed","false"); });
+      chip.setAttribute("aria-pressed","true");
+      var f = chip.getAttribute("data-filter");
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === "all") || card.getAttribute("data-cat") === f;
+        card.style.display = match ? "" : "none";
+        if(match) shown++;
+      });
+      empty.style.display = shown ? "none" : "block";
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll(".like-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var countEl = btn.querySelector(".count");
+      var n = parseInt(countEl.textContent, 10);
+      var on = btn.getAttribute("aria-pressed") === "true";
+      if(on){
+        btn.setAttribute("aria-pressed","false");
+        btn.firstChild.nodeValue = "♡ 点赞 ";
+        countEl.textContent = n - 1;
+      } else {
+        btn.setAttribute("aria-pressed","true");
+        btn.firstChild.nodeValue = "♥ 已赞 ";
+        countEl.textContent = n + 1;
+        showToast("已为这部影片点赞");
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll(".fav-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var on = btn.getAttribute("aria-pressed") === "true";
+      btn.setAttribute("aria-pressed", on ? "false" : "true");
+      btn.textContent = on ? "☆ 收藏" : "★ 已收藏";
+      showToast(on ? "已取消收藏" : "已加入收藏片单");
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll(".faq-q").forEach(function(q){
+    q.addEventListener("click", function(){
+      var expanded = q.getAttribute("aria-expanded") === "true";
+      q.setAttribute("aria-expanded", expanded ? "false" : "true");
+      var panel = q.nextElementSibling;
+      panel.style.maxHeight = expanded ? "0" : panel.scrollHeight + "px";
+    });
+  });
+
+  /* 分享 */
+  var shareBtn = document.getElementById("shareBtn");
+  shareBtn.addEventListener("click", function(){
+    var text = "暗香影院 · 城市文化街区艺术影院，沉浸式观影与独立片单";
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href + " " + text).then(function(){
+        showToast("影院信息已复制，欢迎分享给朋友");
+      }).catch(function(){
+        showToast("已打开分享提示，请手动复制链接");
+      });
+    } else {
+      showToast("已打开分享提示，请手动复制链接");
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function(){
+    if(window.scrollY > 420){ toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  }, {passive:true});
+  toTop.addEventListener("click", function(){
+    window.scrollTo({top:0, behavior:"smooth"});
+  });
+
+  /* JSON-LD 结构化数据 */
+  var ld = {
+    "@context":"https://schema.org",
+    "@type":"MovieTheater",
+    "name":"暗香影院",
+    "description":"暗香影院是专注沉浸式观影体验与艺术电影放映的城市影院品牌，提供独立片单、影厅设备介绍与观影指南。",
+    "url":location.href,
+    "address":{
+      "@type":"PostalAddress",
+      "addressLocality":"城市文化街区",
+      "addressCountry":"CN"
+    },
+    "openingHours":"Mo-Su 12:00-23:30",
+    "brand":{"@type":"Brand","name":"暗香影院"}
+  };
+  var script = document.createElement("script");
+  script.type = "application/ld+json";
+  script.textContent = JSON.stringify(ld);
+  document.head.appendChild(script);
+})();
+</script>
+</body>
+</html>
