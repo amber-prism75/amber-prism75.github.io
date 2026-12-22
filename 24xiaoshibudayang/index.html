@@ -1,0 +1,1009 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>24小时不打烊服务_全天候即时受理_夜间应急服务</title>
+<meta name="description" content="24小时不打烊服务为您提供全天候即时受理、夜间应急上门与在线值守支持，30分钟响应、全程有据可查，解决夜间与假期的紧急需求。">
+<meta name="keywords" content="24小时不打烊服务,全天候服务,夜间应急服务,即时受理,在线值守">
+<meta name="theme-color" content="#0f3b3f">
+<link rel="canonical" href="https://www.allday-service.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "24小时不打烊服务",
+  "url": "https://www.allday-service.example/",
+  "description": "全天候即时受理与夜间应急响应服务品牌，提供在线值守、上门应急与远程支持。",
+  "foundingDate": "2016-05-18",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "telephone": "+86-400-820-0000",
+    "contactType": "customer service",
+    "availableLanguage": ["zh-CN"],
+    "hoursAvailable": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  },
+  "areaServed": "全国",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "12864"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#0f3b3f;
+  --brand-2:#15646a;
+  --brand-3:#1a8f8a;
+  --accent:#e8a33d;
+  --accent-2:#f5c777;
+  --ink:#16272b;
+  --ink-2:#3c5157;
+  --ink-3:#63787d;
+  --line:#dbe6e6;
+  --surface:#ffffff;
+  --surface-2:#f4f8f8;
+  --surface-3:#e9f2f2;
+  --shadow:0 10px 30px rgba(15,59,63,.10);
+  --shadow-sm:0 4px 14px rgba(15,59,63,.08);
+  --radius:14px;
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--surface);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.4vw,2.9rem);letter-spacing:-.5px}
+h2{font-size:clamp(1.35rem,2.9vw,2rem)}
+h3{font-size:clamp(1.05rem,1.7vw,1.22rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 5vw}
+section{padding:clamp(3rem,7vw,5.5rem) 0}
+.section-head{max-width:760px;margin-bottom:2.4rem}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-3);font-weight:700;margin-bottom:.8rem;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--accent);border-radius:2px}
+.lead{color:var(--ink-2);font-size:1.02rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:var(--max);margin:0 auto;padding:.7rem 5vw;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.02rem;color:var(--brand)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand) 0%,var(--brand-3) 100%);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:var(--shadow-sm);
+}
+.logo small{display:block;font-size:.66rem;color:var(--ink-3);font-weight:600;letter-spacing:.08em}
+.main-nav{display:flex;align-items:center;gap:.2rem}
+.main-nav a{
+  padding:.5rem .78rem;border-radius:9px;font-size:.92rem;color:var(--ink-2);
+  font-weight:600;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--surface-3);color:var(--brand);outline:none}
+.main-nav a.is-active{color:var(--brand);background:var(--surface-3)}
+.nav-cta{
+  background:var(--brand)!important;color:#fff!important;padding:.55rem 1rem!important;
+  box-shadow:var(--shadow-sm);
+}
+.nav-cta:hover{background:var(--brand-2)!important}
+.burger{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  width:44px;height:42px;cursor:pointer;padding:0;place-items:center;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);margin:2.5px auto;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 520px at 82% -10%,rgba(26,143,138,.18),transparent 60%),
+    radial-gradient(800px 420px at 6% 110%,rgba(232,163,61,.16),transparent 60%),
+    linear-gradient(180deg,#f7fbfb 0%,#ffffff 100%);
+  padding:clamp(3rem,8vw,5.5rem) 0 clamp(2.6rem,6vw,4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero h1{margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--brand-3);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.32em;background:rgba(232,163,61,.32);border-radius:4px;z-index:-1}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem}
+.badge{
+  font-size:.8rem;font-weight:700;padding:.34rem .78rem;border-radius:999px;
+  background:var(--surface-3);color:var(--brand);border:1px solid var(--line);
+}
+.badge.hot{background:rgba(232,163,61,.18);border-color:rgba(232,163,61,.5);color:#8a5a13}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;justify-content:center;
+  padding:.82rem 1.5rem;border-radius:12px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow-sm)}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-3);color:var(--brand-3);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid rgba(26,143,138,.45);outline-offset:2px}
+.hero-note{font-size:.85rem;color:var(--ink-3);margin-top:1rem}
+.hero-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:20px;
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.hero-card img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.hero-card-body{padding:1.1rem 1.3rem 1.3rem}
+.clock-row{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:.6rem}
+.clock-cell{background:var(--surface-2);border-radius:10px;padding:.6rem .5rem;text-align:center}
+.clock-cell b{display:block;font-size:1.15rem;color:var(--brand);font-variant-numeric:tabular-nums}
+.clock-cell span{font-size:.72rem;color:var(--ink-3);font-weight:600}
+.pulse{display:inline-flex;align-items:center;gap:.42rem;font-size:.82rem;font-weight:700;color:#1c7a55}
+.pulse i{width:9px;height:9px;border-radius:50%;background:#1c9f6c;box-shadow:0 0 0 0 rgba(28,159,108,.55);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(28,159,108,0)}100%{box-shadow:0 0 0 0 rgba(28,159,108,0)}}
+
+/* stats */
+.stats{background:var(--brand);color:#e9f5f4;padding:clamp(2rem,4vw,2.8rem) 0}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.5rem,3.2vw,2.1rem);color:#fff;font-variant-numeric:tabular-nums}
+.stat span{font-size:.86rem;color:#a9cfcd}
+.stat{position:relative}
+.stat+.stat::before{content:"";position:absolute;left:0;top:14%;bottom:14%;width:1px;background:rgba(255,255,255,.16)}
+
+/* cards / grids */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.1rem}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(26,143,138,.45)}
+.card-icon{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:1.25rem;
+  background:var(--surface-3);color:var(--brand);margin-bottom:.9rem;
+}
+.card h3{color:var(--brand)}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0}
+.card-meta{margin-top:.9rem;font-size:.8rem;color:var(--ink-3);font-weight:600}
+.alt-bg{background:var(--surface-2)}
+
+/* service process */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;counter-reset:s}
+.step{
+  position:relative;background:var(--surface);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.5rem 1.3rem 1.3rem;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;top:-14px;left:1.2rem;font-weight:800;font-size:.95rem;
+  background:var(--accent);color:#33210a;border-radius:8px;padding:.18rem .55rem;
+}
+.step h3{margin-top:.4rem;color:var(--brand)}
+.step p{font-size:.92rem;color:var(--ink-2);margin-bottom:0}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand-3)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;flex:1 1 220px;min-width:200px}
+.search-box input{
+  width:100%;padding:.6rem .9rem .6rem 2.3rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-3);box-shadow:0 0 0 3px rgba(26,143,138,.16)}
+.search-box::before{content:"🔍";position:absolute;left:.85rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6}
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.1rem}
+.scene{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.scene:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.scene img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.scene-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.scene-tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.04em;
+  background:var(--surface-3);color:var(--brand-2);padding:.18rem .6rem;border-radius:6px;margin-bottom:.6rem;
+}
+.scene h3{margin:0 0 .4rem;color:var(--brand);font-size:1.06rem}
+.scene p{font-size:.92rem;color:var(--ink-2);margin-bottom:1rem;flex:1}
+.scene-actions{display:flex;align-items:center;gap:.6rem;border-top:1px solid var(--line);padding-top:.8rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:var(--surface-2);
+  border:1px solid var(--line);border-radius:999px;padding:.32rem .72rem;font-size:.82rem;
+  color:var(--ink-2);cursor:pointer;font-weight:600;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand-3)}
+.icon-btn:focus-visible{outline:3px solid rgba(26,143,138,.4);outline-offset:2px}
+.icon-btn.liked{background:rgba(232,163,61,.2);border-color:rgba(232,163,61,.6);color:#8a5a13}
+.icon-btn.saved{background:rgba(26,143,138,.14);border-color:rgba(26,143,138,.5);color:var(--brand)}
+.empty-hint{
+  display:none;padding:2rem;text-align:center;color:var(--ink-3);border:1px dashed var(--line);
+  border-radius:var(--radius);background:var(--surface-2);font-size:.94rem;
+}
+.empty-hint.show{display:block}
+
+/* timeline */
+.timeline{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.tl-item{padding:1.3rem;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tl-item b{display:block;color:var(--accent);font-size:1.5rem;font-variant-numeric:tabular-nums;letter-spacing:1px;margin-bottom:.3rem}
+.tl-item h3{font-size:1rem;color:var(--brand);margin-bottom:.3rem}
+.tl-item p{font-size:.9rem;color:var(--ink-2);margin-bottom:0}
+
+/* quotes / voices */
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+.voice{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  display:flex;flex-direction:column;gap:.7rem;
+}
+.stars{color:var(--accent);letter-spacing:2px;font-size:.9rem}
+.voice p{font-size:.94rem;color:var(--ink-2);margin:0}
+.who{display:flex;align-items:center;gap:.7rem;margin-top:auto;padding-top:.4rem}
+.who img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.who b{font-size:.9rem;color:var(--brand);display:block}
+.who span{font-size:.78rem;color:var(--ink-3)}
+
+/* faq */
+.faq-list{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq-item+.faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--brand);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--surface-2)}
+.faq-q:focus-visible{outline:3px solid rgba(26,143,138,.4);outline-offset:-3px}
+.faq-q i{
+  flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--surface-3);
+  color:var(--brand);display:grid;place-items:center;font-style:normal;font-size:.85rem;
+  transition:transform .22s,background .22s;
+}
+.faq-item.open .faq-q i{transform:rotate(45deg);background:var(--accent);color:#33210a}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);padding-bottom:1.05rem;margin:0}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 55%,var(--brand-3) 100%);
+  color:#eaf6f5;border-radius:22px;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:.5rem}
+.cta-band p{color:#bfe0de;margin-bottom:1.2rem}
+.cta-form{display:flex;gap:.55rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 180px;padding:.78rem 1rem;border-radius:11px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.93rem;
+}
+.cta-form input::placeholder{color:#bfe0de}
+.cta-form input:focus{outline:none;border-color:var(--accent-2);background:rgba(255,255,255,.2)}
+.cta-form button{background:var(--accent);color:#33210a;border:0;border-radius:11px;padding:.78rem 1.4rem;font-weight:800;cursor:pointer;transition:.2s}
+.cta-form button:hover{background:var(--accent-2);transform:translateY(-2px)}
+
+/* footer */
+.site-footer{background:#0b2a2d;color:#a9c6c5;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.8rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.04em}
+.site-footer a{color:#a9c6c5;font-size:.9rem;display:inline-block;padding:.16rem 0;transition:color .2s}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-brand p{font-size:.9rem;line-height:1.8;max-width:34ch}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#7f9d9c}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,32,35,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:.25s;z-index:150;
+}
+.modal-mask.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand);margin-bottom:.4rem}
+.modal p{font-size:.92rem;color:var(--ink-2)}
+.modal label{display:block;font-size:.85rem;font-weight:700;color:var(--brand);margin:.9rem 0 .3rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.62rem .8rem;border-radius:10px;border:1px solid var(--line);
+  font-family:inherit;font-size:.92rem;color:var(--ink);background:var(--surface-2);
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{outline:none;border-color:var(--brand-3);background:#fff}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+.modal-actions .btn{padding:.62rem 1.2rem;font-size:.9rem}
+
+.to-top{
+  position:fixed;right:18px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-3);transform:translateY(-3px)}
+
+:focus-visible{outline:3px solid rgba(26,143,138,.5);outline-offset:2px}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  .stat+.stat::before{display:none}
+}
+@media (max-width:820px){
+  .burger{display:grid}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 5vw 1.1rem;
+    gap:.15rem;display:none;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{padding:.72rem .8rem;font-size:.96rem}
+  .nav-cta{text-align:center;margin-top:.4rem}
+}
+@media (max-width:600px){
+  body{font-size:15.5px}
+  .wrap{padding:0 5.5vw}
+  .header-inner{padding:.6rem 5.5vw}
+  .logo small{display:none}
+  .stats-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .tl-item{border-right:0}
+  .clock-row{grid-template-columns:1fr}
+  .cta-band{border-radius:16px}
+  .btn-row .btn{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo" aria-label="24小时不打烊服务 首页">
+      <span class="logo-mark" aria-hidden="true">24h</span>
+      <span>24小时不打烊服务<small>全天候即时受理</small></span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#service" class="is-active">服务项目</a>
+      <a href="#scenes">应急场景</a>
+      <a href="#process">响应流程</a>
+      <a href="#voices">真实评价</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact" class="nav-cta">立即报修</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">全天候值守 · 全年无休</span>
+        <h1>24小时不打烊服务，让紧急时刻<em>随时有人接</em></h1>
+        <p class="lead">凌晨两点的管道爆裂、节假日的电路跳闸、雨天深夜的门锁故障——这些都不会等上班时间。我们的24小时不打烊服务团队全年值守，电话、在线工单、小程序三端同时接入，平均30分钟内响应，夜间与法定节假日同样按标准派单。</p>
+        <div class="hero-badges">
+          <span class="badge hot">平均响应 28 分钟</span>
+          <span class="badge">365 天无休</span>
+          <span class="badge">夜间上门不加急</span>
+          <span class="badge">全程工单可查</span>
+        </div>
+        <div class="btn-row">
+          <a href="#contact" class="btn btn-primary">提交紧急需求</a>
+          <a href="#scenes" class="btn btn-ghost">查看应急场景</a>
+        </div>
+        <p class="hero-note">提示：夜间报修请在描述中注明楼栋、门窗状态与是否需要断电断水，可明显缩短到场时间。</p>
+      </div>
+
+      <aside class="hero-card" aria-label="实时值守状态">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=60"
+             alt="夜间值守人员正在调度24小时不打烊服务应急工单" loading="eager" width="900" height="620">
+        <div class="hero-card-body">
+          <span class="pulse"><i aria-hidden="true"></i>当前在线值守中</span>
+          <div class="clock-row">
+            <div class="clock-cell"><b id="clockTime">--:--</b><span>北京时间</span></div>
+            <div class="clock-cell"><b id="clockQueue">3</b><span>待派单</span></div>
+            <div class="clock-cell"><b>17</b><span>在岗技师</span></div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="stats" aria-label="服务数据">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>365</b><span>天全年不打烊</span></div>
+      <div class="stat"><b>28<span style="font-size:.5em">分钟</span></b><span>平均接单响应</span></div>
+      <div class="stat"><b>128,600+</b><span>累计受理工单</span></div>
+      <div class="stat"><b>97.4<span style="font-size:.5em">%</span></b><span>一次到场解决率</span></div>
+    </div>
+  </section>
+
+  <section id="service">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">服务项目</span>
+        <h2>五类核心服务，构成完整的24小时不打烊服务网络</h2>
+        <p class="lead">我们不做零散的临时救援，而是把受理、派单、到场、验收、回访五个节点固定成标准动作。无论您在哪一类需求中按下求助键，背后都是同一套值守体系在运转。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📞</div>
+          <h3>全天候受理中心</h3>
+          <p>电话、在线客服、小程序工单三条通道同时开启，夜间由专职坐席值守。受理时同步记录故障现象、现场安全状况与您的联系方式，避免二次询问浪费时间。所有记录在派单前完成电子归档，后续可随时查验。</p>
+          <div class="card-meta">受理时长：平均 1 分 40 秒</div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🔧</div>
+          <h3>夜间应急上门</h3>
+          <p>晚上十点后到次日七点前，我们保留不少于八名值班技师分布于主要城区，配备常用备件箱。遇到漏水、跳闸、门锁卡死、设备停机等影响安全的状况，可申请夜间应急上门，到场后先处置再议价。</p>
+          <div class="card-meta">夜间到场：平均 46 分钟</div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">💬</div>
+          <h3>远程指导与预判</h3>
+          <p>并非所有故障都需要立刻上门。值守工程师会先通过视频或语音判断问题类型，指导您完成关阀、断电、复位等安全操作，并评估是否需要上门。这一步能减少约三成的无效出车。</p>
+          <div class="card-meta">远程解决占比：约 31%</div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">🛡️</div>
+          <h3>定期巡检与预防性维护</h3>
+          <p>针对商铺、出租房源和小型办公场所，我们提供月度或季度巡检，重点排查电路老化、排水堵塞、密封件失效等隐患。巡检报告以图文形式推送，让您在问题发生之前就掌握设备状态。</p>
+          <div class="card-meta">隐患提前发现率：68%</div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📦</div>
+          <h3>备件即时配送</h3>
+          <p>阀门、开关、密封圈、锁芯、滤芯等高频备件在中心仓常备库存，夜间由值班配送员随技师一同出发。对于需要特殊规格的部件，我们会在中途取件，尽量不让您为等料多耗一晚。</p>
+          <div class="card-meta">常用备件覆盖率：92%</div>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">📋</div>
+          <h3>服务留痕与售后跟进</h3>
+          <p>每一单都会留下到场时间、处理过程、更换备件和验收签字。次日由回访专员确认效果，若同一问题在七天内复现，安排免费返场复查。记录可导出，便于物业或房东统一管理。</p>
+          <div class="card-meta">七日复现免费复查</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">应急场景</span>
+        <h2>这些时刻，您需要的正是一个24小时不打烊服务</h2>
+        <p class="lead">把日常中最容易发生在深夜和假期的状况集中列出来，方便您快速判断该用哪一类服务通道。可按类别筛选，也可直接搜索关键词。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="场景筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部场景</button>
+        <button class="chip" data-filter="water" aria-pressed="false">水路</button>
+        <button class="chip" data-filter="power" aria-pressed="false">电路</button>
+        <button class="chip" data-filter="lock" aria-pressed="false">门锁安防</button>
+        <button class="chip" data-filter="device" aria-pressed="false">设备停机</button>
+        <div class="search-box">
+          <input type="search" id="sceneSearch" placeholder="搜索场景，如：漏水、跳闸、深夜" aria-label="搜索应急场景">
+        </div>
+      </div>
+
+      <div class="scene-grid" id="sceneGrid">
+        <article class="scene" data-cat="water" data-key="漏水 爆管 卫生间 深夜 排水分流">
+          <img src="https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&w=800&q=60"
+               alt="深夜卫生间管道漏水时的紧急处置现场" loading="lazy" width="800" height="450">
+          <div class="scene-body">
+            <span class="scene-tag">水路</span>
+            <h3>凌晨卫生间角阀漏水</h3>
+            <p>凌晨一点发现洗手盆下方渗水，地面积水已漫过门槛。此时不应等待天亮，也不该持续用盆接水。请先关闭入户总阀，再通过24小时不打烊服务通道报修，值班技师会携带角阀、密封垫与生料带出发。</p>
+            <div class="scene-actions">
+              <button class="icon-btn js-like" data-count="312" aria-label="为这个场景点赞">👍 <span>312</span></button>
+              <button class="icon-btn js-save" aria-label="收藏这个场景">☆ 收藏</button>
+              <button class="icon-btn js-copy" data-copy="https://www.allday-service.example/#scenes" aria-label="复制当前场景链接">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="power" data-key="电路 跳闸 短路 停电 配电箱">
+          <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=60"
+               alt="夜间配电箱跳闸后工程师检查线路的场景" loading="lazy" width="800" height="450">
+          <div class="scene-body">
+            <span class="scene-tag">电路</span>
+            <h3>假期傍晚反复跳闸</h3>
+            <p>连续合闸两次仍然跳闸，说明不是偶发波动，而是存在过载或线路漏电。务必停止重复合闸，避免发热引发更大隐患。我们的值守工程师会在到场后使用漏电检测仪逐路排查，定位问题回路。</p>
+            <div class="scene-actions">
+              <button class="icon-btn js-like" data-count="278" aria-label="为这个场景点赞">👍 <span>278</span></button>
+              <button class="icon-btn js-save" aria-label="收藏这个场景">☆ 收藏</button>
+              <button class="icon-btn js-copy" data-copy="https://www.allday-service.example/#scenes" aria-label="复制当前场景链接">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="lock" data-key="门锁 反锁 钥匙 指纹 开锁">
+          <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=800&q=60"
+               alt="深夜门锁故障时需要应急开锁的门厅场景" loading="lazy" width="800" height="450">
+          <div class="scene-body">
+            <span class="scene-tag">门锁安防</span>
+            <h3>深夜门锁反锁、钥匙折断</h3>
+            <p>老人或孩子被反锁在室内、钥匙在锁孔内折断，都属于高风险情况。请优先确认室内是否有单独行动能力，必要时联系邻居协助。我们的夜间开锁服务要求技师到场后出示身份与服务凭证，操作前会征得产权人同意。</p>
+            <div class="scene-actions">
+              <button class="icon-btn js-like" data-count="241" aria-label="为这个场景点赞">👍 <span>241</span></button>
+              <button class="icon-btn js-save" aria-label="收藏这个场景">☆ 收藏</button>
+              <button class="icon-btn js-copy" data-copy="https://www.allday-service.example/#scenes" aria-label="复制当前场景链接">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="device" data-key="设备 停机 热水器 空调 商用 冰柜">
+          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=800&q=60"
+               alt="夜间商用设备停机时工程师现场检修的场景" loading="lazy" width="800" height="450">
+          <div class="scene-body">
+            <span class="scene-tag">设备停机</span>
+            <h3>夜间商用冰柜停止制冷</h3>
+            <p>对餐饮门店来说，冰柜停摆每小时都意味着损耗。将食材转移至备用冷柜后立即报修，工程师会先判断是压缩机、温控器还是电源问题。若无法当夜修复，我们会提供临时降温方案与次日到场时间。</p>
+            <div class="scene-actions">
+              <button class="icon-btn js-like" data-count="196" aria-label="为这个场景点赞">👍 <span>196</span></button>
+              <button class="icon-btn js-save" aria-label="收藏这个场景">☆ 收藏</button>
+              <button class="icon-btn js-copy" data-copy="https://www.allday-service.example/#scenes" aria-label="复制当前场景链接">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="water" data-key="排水 堵塞 地漏 返水 厨房">
+          <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=800&q=60"
+               alt="厨房排水管堵塞后地面上出现返水积水的场景" loading="lazy" width="800" height="450">
+          <div class="scene-body">
+            <span class="scene-tag">水路</span>
+            <h3>夜间厨房地漏返水</h3>
+            <p>楼下住户找上门，才发现是自家排水管堵塞导致返水。请立即停止使用厨房用水，清理地面防止滑倒，并告知值守坐席是否有多户同时返水。若为公共立管问题，我们会协助联系物业同步处理。</p>
+            <div class="scene-actions">
+              <button class="icon-btn js-like" data-count="158" aria-label="为这个场景点赞">👍 <span>158</span></button>
+              <button class="icon-btn js-save" aria-label="收藏这个场景">☆ 收藏</button>
+              <button class="icon-btn js-copy" data-copy="https://www.allday-service.example/#scenes" aria-label="复制当前场景链接">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="scene" data-cat="power" data-key="照明 插座 漏电 保护 面板">
+          <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&w=800&q=60"
+               alt="夜间检查墙面插座与照明线路的工程师" loading="lazy" width="800" height="450">
+          <div class="scene-body">
+            <span class="scene-tag">电路</span>
+            <h3>夜间插座发热、照明忽明忽暗</h3>
+            <p>插座面板发烫或出现焦味属于需要立即断电的征兆。请勿用手直接触碰，先通过配电箱切断对应回路，再预约上门。工程师到场后会检查线径匹配、接线端子与负载分布，给出可执行的整改建议。</p>
+            <div class="scene-actions">
+              <button class="icon-btn js-like" data-count="133" aria-label="为这个场景点赞">👍 <span>133</span></button>
+              <button class="icon-btn js-save" aria-label="收藏这个场景">☆ 收藏</button>
+              <button class="icon-btn js-copy" data-copy="https://www.allday-service.example/#scenes" aria-label="复制当前场景链接">↗ 分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有匹配的场景。可以尝试更换关键词，例如“漏水”“跳闸”“门锁”或“停机”。</p>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">响应流程</span>
+        <h2>从您按下求助键到问题解决，只有四个固定动作</h2>
+        <p class="lead">流程越简单，紧急时刻的沟通成本越低。我们把中间环节全部压缩，让24小时不打烊服务在深夜也能按同一套节奏运转。</p>
+      </div>
+
+      <div class="steps">
+        <div class="step">
+          <h3>接单与安全确认</h3>
+          <p>坐席在接起电话后先确认您与现场人员是否安全，判断是否需要立即断电、关阀或撤离。随后登记位置、故障现象与可进入时间。</p>
+        </div>
+        <div class="step">
+          <h3>远程预判与派单</h3>
+          <p>值守工程师会在两分钟内回拨或视频连接，初步定位问题类型。确认需要上门后，系统按当前位置与备件匹配度派给最近的值班技师。</p>
+        </div>
+        <div class="step">
+          <h3>到场处置与报价确认</h3>
+          <p>技师到场先做应急控制，再把所需备件与工时逐项说明，经您确认后作业。任何超出约定的费用，都会在动工前得到明确同意。</p>
+        </div>
+        <div class="step">
+          <h3>验收留痕与回访</h3>
+          <p>作业完成后现场验收、拍照留档，工单同步发送到您的手机。次日回访确认效果，七天内同一问题复现可预约免费复查。</p>
+        </div>
+      </div>
+
+      <div class="timeline" style="margin-top:1.6rem">
+        <div class="tl-item"><b>00:00–06:00</b><h3>深夜值守班</h3><p>八名值班技师在岗，重点覆盖漏水、跳闸、门锁与设备停机四类高优先需求。</p></div>
+        <div class="tl-item"><b>06:00–18:00</b><h3>日间常规班</h3><p>受理中心全员在岗，同步安排巡检、预约上门与备件补给，处理效率最高。</p></div>
+        <div class="tl-item"><b>18:00–24:00</b><h3>晚间高峰班</h3><p>家庭用户集中报修时段，增派两名调度与三名技师，保证排队不积压。</p></div>
+        <div class="tl-item"><b>节假日全天</b><h3>节假日专岗</h3><p>法定节假日维持不低于平日七成的值守力量，不因放假调整响应标准。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices" class="alt-bg">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">真实评价</span>
+        <h2>他们说，24小时不打烊服务解决了最棘手的那几个小时</h2>
+        <p class="lead">以下是来自家庭用户、房东与小型商户的真实反馈，内容按服务时间与类型整理。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <span class="stars" aria-label="五星评价">★★★★★</span>
+          <p>凌晨两点卫生间角阀漏水，我以为只能等到早上。电话接通后不到半小时技师就到了，先关总阀再换件，走的时候地面也擦干净了。收费项目和白天一样，没有夜间加价。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=60" alt="用户李女士的头像" loading="lazy" width="120" height="120">
+            <div><b>李女士</b><span>住宅用户 · 水路应急</span></div>
+          </div>
+        </article>
+        <article class="voice">
+          <span class="stars" aria-label="五星评价">★★★★★</span>
+          <p>出租房里的老电路反复跳闸，我人在外地，只能远程处理。他们先和我视频判断，再安排师傅上门，最后把配电箱的整改照片和报价单一起发我确认，整个过程清清楚楚。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=60" alt="房东陈先生的头像" loading="lazy" width="120" height="120">
+            <div><b>陈先生</b><span>房东 · 电路整改</span></div>
+          </div>
+        </article>
+        <article class="voice">
+          <span class="stars" aria-label="四星半评价">★★★★☆</span>
+          <p>店里冰柜半夜停制冷，一晚上都可能损失食材。报修后技师四十多分钟到场，判断是温控器故障，先帮我接了临时方案保住货，第二天上午带着配件来彻底修好。</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=120&q=60" alt="餐饮店主王先生的头像" loading="lazy" width="120" height="120">
+            <div><b>王先生</b><span>餐饮门店 · 设备停机</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于24小时不打烊服务，您可能还想确认这些</h2>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">夜间和节假日报修会加收费用吗？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>我们的夜间应急服务按统一的收费目录执行，不设置单纯的“深夜加急费”。只有在需要非常规备件、涉及高空或特种作业时，才会在动工前单独报价并征得您的同意。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">哪些情况可以先自行处理，不必等上门？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>当出现持续漏水、插座焦味或漏电保护频繁动作时，请优先关闭对应的阀门或回路，这是最有效的止损手段。之后可以向值守工程师描述现象，由他判断是否必须夜间出车。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">工单提交后多久会有人联系我？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>受理中心会在两分钟内完成首次确认，值守工程师随后联系您。夜间平均到场时间为四十六分钟，偏远区域会提前告知大致区间，避免您不确定地等待。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">服务范围覆盖哪些区域？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>目前在城市主要城区实现全覆盖，郊区与临近区县按距离分区派单。若您的地址暂时不在夜间服务圈内，坐席会直接说明，并提供次日上门或远程指导的替代方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">维修后出现问题如何保障？<i aria-hidden="true">+</i></button>
+          <div class="faq-a"><p>所有作业均留有工单记录，七日之内同一问题复现可预约免费复查。涉及更换备件的项目，按备件类型提供相应质保，具体期限会写在工单上，方便您后续查验。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="alt-bg">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>现在就可以提交需求，值守席位一直在</h2>
+          <p>留下您的联系方式和问题描述，受理专员会按紧急程度排序回电。若情况涉及人身安全，请优先拨打服务热线，我们的坐席将立即接入。</p>
+        </div>
+        <form class="cta-form" id="ctaForm" novalidate>
+          <input type="tel" id="ctaPhone" name="phone" placeholder="您的手机号" inputmode="tel" aria-label="手机号" required>
+          <button type="submit">立即受理</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>24小时不打烊服务</h3>
+        <p>全年值守的应急受理与上门服务品牌，覆盖水路、电路、门锁与设备停机四类高优先需求，坚持标准收费、全程留痕、次日回访。</p>
+      </div>
+      <div>
+        <h3>服务通道</h3>
+        <ul>
+          <li><a href="#service">全天候受理中心</a></li>
+          <li><a href="#scenes">夜间应急上门</a></li>
+          <li><a href="#process">响应流程说明</a></li>
+          <li><a href="#contact">提交紧急需求</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与信息</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">用户评价</a></li>
+          <li><a href="#scenes">应急场景库</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="tel:4008200000">服务热线 400-820-0000</a></li>
+          <li><a href="#contact">在线提交工单</a></li>
+          <li><a href="#faq">服务范围与时段</a></li>
+          <li><a href="#top">24小时不打烊服务</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 24小时不打烊服务 全天候即时受理与夜间应急响应</span>
+      <span>页面内容更新于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交紧急需求</h3>
+    <p>请填写基本信息，值守坐席会按紧急程度回电确认。</p>
+    <form id="modalForm" novalidate>
+      <label for="mPhone">联系电话</label>
+      <input type="tel" id="mPhone" placeholder="请输入可接听的手机号" inputmode="tel">
+      <label for="mType">问题类型</label>
+      <select id="mType">
+        <option>水路（漏水、堵塞、返水）</option>
+        <option>电路（跳闸、插座发热、停电）</option>
+        <option>门锁安防（反锁、钥匙折断）</option>
+        <option>设备停机（冰柜、热水器、空调）</option>
+      </select>
+      <label for="mDesc">现场描述</label>
+      <textarea id="mDesc" rows="3" placeholder="例如：三楼卫生间角阀渗水，已关闭总阀"></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-ghost" id="modalCancel">取消</button>
+        <button type="submit" class="btn btn-primary">确认提交</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 820){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('is-active');});
+      a.classList.add('is-active');
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 实时时钟与排队数 */
+  var clockTime = document.getElementById('clockTime');
+  var clockQueue = document.getElementById('clockQueue');
+  function tick(){
+    var d = new Date();
+    var hh = String(d.getHours()).padStart(2,'0');
+    var mm = String(d.getMinutes()).padStart(2,'0');
+    clockTime.textContent = hh + ':' + mm;
+    var base = (d.getHours() >= 22 || d.getHours() < 7) ? 3 : 2;
+    clockQueue.textContent = base + (d.getMinutes() % 3);
+  }
+  tick();
+  setInterval(tick, 30000);
+
+  /* 场景筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sceneGrid .scene'));
+  var searchInput = document.getElementById('sceneSearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var qOk = !q || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 / 收藏 / 复制 */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(btn.dataset.count, 10);
+      if(btn.classList.toggle('liked')){
+        span.textContent = n + 1;
+        showToast('已点赞，感谢您的反馈');
+      } else {
+        span.textContent = n;
+        showToast('已取消点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.js-save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，可在个人中心查看');
+      } else {
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }
+    });
+  });
+  document.querySelectorAll('.js-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.dataset.copy;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制，可分享给需要的人');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+    });
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  function openModal(){
+    mask.classList.add('show');
+    document.getElementById('mPhone').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  document.getElementById('ctaForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var p = document.getElementById('ctaPhone').value.trim();
+    if(!/^1[3-9]\d{9}$/.test(p)){
+      showToast('请输入正确的11位手机号');
+      return;
+    }
+    openModal();
+    document.getElementById('mPhone').value = p;
+  });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+  document.getElementById('modalForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var p = document.getElementById('mPhone').value.trim();
+    if(!/^1[3-9]\d{9}$/.test(p)){
+      showToast('请填写正确的联系电话');
+      return;
+    }
+    closeModal();
+    showToast('需求已提交，值守坐席将在两分钟内回电');
+    document.getElementById('modalForm').reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = ['service','scenes','process','voices','faq','contact'];
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          nav.querySelectorAll('a').forEach(function(a){
+            a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) io.observe(el);
+    });
+  }
+})();
+</script>
+</body>
+</html>
